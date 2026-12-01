@@ -1,0 +1,30 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Temporary Files
+*.tmp
+*.bak
+*.swp
+*.old
+
+# Logs
+*.log
+
+# Environment Files
+.env
+.env.*
+!.env.example
+
+# Build Outputs
+dist/
+build/
+out/
+
+# Backup Files
+*.backup
