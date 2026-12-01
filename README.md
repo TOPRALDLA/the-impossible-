@@ -47,7 +47,7 @@ Newer versions may remain proprietary and are not necessarily published here.
 
 The Impossible is licensed under the Apache License 2.0.
 
-See LICENSE for more information.
+See [LICENSE](LICENSE) for more information.
 
 🔗 Project
 
