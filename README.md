@@ -1,41 +1,56 @@
 ♟️ The Impossible
 
-An unpredictable chess opponent.
+*An unpredictable chess opponent.*
 
-<p align="center">
-  <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="Apache 2.0">
-  <img src="https://img.shields.io/badge/Language-JavaScript-yellow.svg" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Project-TChess-8A2BE2.svg" alt="TChess">
-</p>
+You know the rules. You know the moves.
+But do you know what’s coming?
 
 ⸻
 
-“Not every move is predictable. Not every decision is obvious.”
+☠️ Good Luck.
 
-The Impossible is an experimental chess bot developed for the TChess ecosystem.
+So, you’re trying to understand how The Impossible works?
 
-Built around unconventional playing behaviors, unexpected decisions, and a distinctive chess personality.
+Good luck trying to reverse engineer my models.
+
+You can inspect the code. You can analyze the moves. You can stare at the evaluation logic for hours.
+
+And after all that, you might still have absolutely no idea why it played that move.
+
+Not every move makes sense. That’s kind of the point.
+
+The source is open. The logic is your problem.
+
+Happy analyzing. You’ll need it.
+
+⸻
 
 🧠 About
 
-The Impossible explores a different approach to chess bot behavior.
+The Impossible is an experimental and unpredictable chess bot developed for the TChess ecosystem.
 
-Rather than focusing solely on conventional playing patterns, it aims to introduce unpredictability and personality into the game.
+It isn’t designed to be just another chess engine. It explores unconventional decisions, unexpected moves, and distinctive playing behavior.
 
-Every decision is part of its identity.
+Sometimes it finds a brilliant move. Sometimes it makes a decision nobody saw coming.
 
-♟️ Philosophy
+And sometimes, even the developer has questions.
 
-* Unpredictability — Unexpected decisions and unconventional play.
-* Personality — A distinctive approach to every game.
-* Experimentation — Exploring alternative chess-playing behaviors.
-* Independence — A dedicated project within the TChess ecosystem.
+🎭 Philosophy
 
-📦 Releases
+* Unpredictability — Not every move should be obvious.
+* Personality — A chess opponent should feel like more than an algorithm.
+* Experimentation — Unexpected decisions are part of the experience.
+* Independence — Built with its own identity within the TChess ecosystem.
 
-This repository serves as an archive for selected legacy versions of The Impossible.
+📦 Version Availability
 
-Newer versions may remain proprietary and are not necessarily published here.
+The Impossible follows a gradual open-source release approach.
+
+* Newer versions: Will remain proprietary and closed-source.
+* Older versions: Will gradually become open-source over time.
+* Public releases: Selected versions will be published here when they are ready.
+
+This repository does not necessarily contain the latest version of The Impossible.
 
 🛠️ Technology
 
@@ -45,18 +60,14 @@ Newer versions may remain proprietary and are not necessarily published here.
 
 📜 License
 
-The Impossible is licensed under the Apache License 2.0.
-
-See [LICENSE](LICENSE) for more information.
-
-🔗 Project
-
-Developed as part of the TChess ecosystem.
+This project is licensed under the Apache License 2.0.
 
 ⸻
 
 <p align="center">
-  <strong>THE IMPOSSIBLE</strong>
+  **THE IMPOSSIBLE**
   <br>
-  <sub>Unpredictable by design.</sub>
+  *Unpredictable by design.*
+  <br><br>
+  **Good luck. You'll need it.**
 </p>
