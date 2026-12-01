@@ -1,31 +1,31 @@
-♟️ The Impossible
+# ♟️ The Impossible
 
-*An unpredictable chess opponent.*
+##  **An unpredictable chess opponent.**
 
 You know the rules. You know the moves.
-But do you know what’s coming?
+**But do you know what’s coming?**
 
 ⸻
 
-☠️ Good Luck.
+### ☠️ Good Luck.
 
 So, you’re trying to understand how The Impossible works?
 
-Good luck trying to reverse engineer my models.
+# Good luck trying to reverse engineer my models.
 
 You can inspect the code. You can analyze the moves. You can stare at the evaluation logic for hours.
 
-And after all that, you might still have absolutely no idea why it played that move.
+And after all that, **you might still have absolutely no idea why it played that move.**
 
 Not every move makes sense. That’s kind of the point.
 
 The source is open. The logic is your problem.
 
-Happy analyzing. You’ll need it.
+Happy analyzing. **You’ll need it.**
 
 ⸻
 
-🧠 About
+## 🧠 About
 
 The Impossible is an experimental and unpredictable chess bot developed for the TChess ecosystem.
 
@@ -35,14 +35,14 @@ Sometimes it finds a brilliant move. Sometimes it makes a decision nobody saw co
 
 And sometimes, even the developer has questions.
 
-🎭 Philosophy
+## 🎭 Philosophy
 
-* Unpredictability — Not every move should be obvious.
-* Personality — A chess opponent should feel like more than an algorithm.
-* Experimentation — Unexpected decisions are part of the experience.
-* Independence — Built with its own identity within the TChess ecosystem.
+* **Unpredictability** — Not every move should be obvious.
+* **Personality** — A chess opponent should feel like more than an algorithm.
+* **Experimentation** — Unexpected decisions are part of the experience.
+* **Independence** — Built with its own identity within the TChess ecosystem.
 
-📦 Version Availability
+## 📦 Version Availability
 
 The Impossible follows a gradual open-source release approach.
 
@@ -52,15 +52,15 @@ The Impossible follows a gradual open-source release approach.
 
 This repository does not necessarily contain the latest version of The Impossible.
 
-🛠️ Technology
+## 🛠️ Technology
 
 * HTML5
 * CSS3
 * Vanilla JavaScript
 
-📜 License
+## 📜 License
 
-This project is licensed under the Apache License 2.0.
+This project is licensed under the [Apache License 2.0](LICENSE) 
 
 ⸻
 
